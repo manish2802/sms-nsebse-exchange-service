@@ -1,0 +1,10 @@
+server:
+  port: 9102
+
+spring:
+  application:
+    name: sms-dummy-exchange-service
+
+exchange:
+  socket-port: 9101
+  interval-ms: 1000
