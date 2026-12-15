@@ -33,7 +33,7 @@ jobs:
 
       # 4. Build and install grpc-contract JAR
       - name: Install grpc contract
-        working-directory: sms-grpc-contract
+        working-directory: sms-nsebse-exchange-service
         run: mvn clean install -DskipTests
 
       # 5. Build wallet-service
